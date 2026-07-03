@@ -1,0 +1,235 @@
+.history-page{
+
+    min-height:100vh;
+
+    background:#F3F5F7;
+
+    padding:50px;
+
+}
+
+.history-container{
+
+    max-width:1050px;
+
+    margin:auto;
+
+}
+
+.history-container h1{
+
+    margin:0;
+
+    color:#1F2937;
+
+    font-size:34px;
+
+}
+
+.history-subtitle{
+
+    color:#6B7280;
+
+    margin-top:10px;
+
+    margin-bottom:35px;
+
+}
+
+.report-card{
+
+    background:white;
+
+    border:1px solid #E5E7EB;
+
+    border-radius:18px;
+
+    padding:24px 28px;
+
+    margin-bottom:22px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    transition:.25s;
+
+}
+
+.report-card:hover{
+
+    border-color:#0F766E;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+
+}
+
+.report-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.report-icon{
+
+    font-size:34px;
+
+    color:#0F766E;
+
+}
+
+.report-left h3{
+
+    margin:0;
+
+    color:#111827;
+
+}
+
+.report-left p{
+
+    margin-top:8px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#6B7280;
+
+}
+
+.report-actions{
+
+    display:flex;
+
+    gap:14px;
+
+}
+
+.view-btn,
+
+.download-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+.view-btn{
+
+    background:#0F766E;
+
+    color:white;
+
+}
+
+.view-btn:hover{
+
+    background:#115E59;
+
+}
+
+.download-btn{
+
+    background:#EEF2F7;
+
+    color:#374151;
+
+}
+
+.download-btn:hover{
+
+    background:#DDE5EC;
+
+}
+
+.empty-state{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:80px;
+
+    text-align:center;
+
+    border:1px solid #E5E7EB;
+
+}
+
+.empty-state svg{
+
+    font-size:70px;
+
+    color:#CBD5E1;
+
+}
+
+.empty-state h3{
+
+    margin-top:20px;
+
+    color:#111827;
+
+}
+
+.empty-state p{
+
+    color:#6B7280;
+
+}
+
+@media(max-width:768px){
+
+    .report-card{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:20px;
+
+    }
+
+    .report-actions{
+
+        width:100%;
+
+    }
+
+    .view-btn,
+
+    .download-btn{
+
+        flex:1;
+
+        justify-content:center;
+
+    }
+
+}

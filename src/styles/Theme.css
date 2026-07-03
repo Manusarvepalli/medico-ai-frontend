@@ -1,0 +1,152 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   COLORS
+=========================== */
+
+:root{
+
+    --primary:#4F46E5;
+    --primary-hover:#4338CA;
+
+    --success:#10B981;
+
+    --warning:#F59E0B;
+
+    --danger:#EF4444;
+
+    --background:#F6F8FC;
+
+    --card:#FFFFFF;
+
+    --text:#111827;
+
+    --subtext:#6B7280;
+
+    --border:#E5E7EB;
+
+    --shadow:0 15px 35px rgba(15,23,42,.08);
+
+}
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:var(--background);
+    color:var(--text);
+
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+
+    background:var(--card);
+
+    border-radius:22px;
+
+    padding:35px;
+
+    box-shadow:var(--shadow);
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.btn{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    border-radius:14px;
+
+    height:52px;
+
+    padding:0 28px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:var(--primary-hover);
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+.input{
+
+    width:100%;
+
+    height:52px;
+
+    border:1px solid var(--border);
+
+    border-radius:14px;
+
+    padding:0 16px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+.input:focus{
+
+    border:1px solid var(--primary);
+
+}
+
+/* ===========================
+   PAGE
+=========================== */
+
+.page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
